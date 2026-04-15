@@ -1,0 +1,21 @@
+{
+  "name": "figma-ds-mcp",
+  "version": "1.0.0",
+  "description": "Figma Design System MCP — inspects Figma components and maps them to local design tokens",
+  "type": "module",
+  "scripts": {
+    "start": "bun run src/index.ts",
+    "dev": "bun --watch src/index.ts",
+    "build": "bun build src/index.ts --outdir dist --target bun",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.24.3",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/node": "^24.2.0",
+    "bun-types": "latest",
+    "typescript": "^5.9.2"
+  }
+}
